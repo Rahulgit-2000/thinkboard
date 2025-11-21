@@ -1,128 +1,111 @@
-📝 ThinkBoard — MERN Notes Application
+ThinkBoard – MERN Notes App
 
-ThinkBoard is a modern and minimal note-taking application built with the MERN stack.
-It allows users to create, edit, view, and delete notes, with a clean UI and cloud-hosted API.
+A clean, beginner-friendly MERN stack notes application featuring CRUD operations, a modern UI, and full cloud deployment.
 
-This project was built to strengthen MERN skills and learn full-stack deployment using Render + Vercel.
+🚀 Features
 
-🚀 Live Demo
+Full CRUD functionality (Create, Read, Update, Delete)
 
-Frontend (Vercel): https://thinkboard-nine.vercel.app
+Rate-limited backend to prevent spam
 
-Backend API (Render): https://thinkboard-2r0o.onrender.com/api/notes
+TailwindCSS + DaisyUI modern UI
 
-🛠 Tech Stack
-Frontend
+Frontend deployed on Vercel
 
-React + Vite
+Backend API deployed on Render
 
-TailwindCSS + DaisyUI
+Database hosted on MongoDB Atlas
 
-Axios
+API protected with CORS
 
-React Router
+Fully responsive design
 
-Backend
+📁 Project Structure 
 
-Node.js
+Backend contains:
 
-Express.js
+Controllers
 
-MongoDB Atlas
+Routes
 
-Mongoose
+Models
 
-Express Rate-Limiter
+Middleware
 
-CORS
+Config
 
-Deployment
+server.js (entry file)
 
-Vercel (Frontend)
+Frontend contains:
 
-Render (Backend)
+Components
 
-MongoDB Atlas (Database)
+Pages
 
-📦 Local Setup
-1️⃣ Clone the repository
+main.jsx (entry file)
+
+Tailwind + Vite configuration files
+
+🌍 Deployment Overview 
+
+Frontend: Hosted on Vercel
+
+Backend: Hosted on Render
+
+Database: MongoDB Atlas
+
+Communication: Frontend sends HTTPS requests → Backend API → MongoDB database
+
+🛠️ Local Setup Instructions
+1. Clone the Repository
 git clone https://github.com/YOUR_USERNAME/thinkboard.git
 cd thinkboard
 
-🧩 Backend Setup
-Navigate into backend
+2. Backend Setup
 cd Backend
 npm install
 
-Create .env file
-MONGO_URI=your_mongodb_atlas_url
+
+Create a .env file:
+
+MONGO_URI=your_mongo_connection_string
 PORT=5001
 
-Start backend
+
+Start backend:
+
 npm start
 
-🎨 Frontend Setup
-Navigate into frontend
+3. Frontend Setup
 cd ../Frontend
 npm install
 
-Create .env file
-VITE_API_URL=https://your-render-backend-url.com/api
 
-Start frontend
+Create a .env file:
+
+VITE_API_URL=http://localhost:5001/api
+
+
+Run frontend:
+
 npm run dev
-
-✨ Features
-
-📝 Create, update, and delete notes
-
-⚡ Lightning-fast UI with Vite + React
-
-☁ Connected to MongoDB Atlas
-
-🔐 Rate-limited backend to prevent spam
-
-🎨 Clean and modern UI built with Tailwind & DaisyUI
-
-🌐 Fully deployed on cloud services
-
-📚 Project Structure
-ThinkBoard/
-│
-├── Backend/
-│   ├── controllers/
-│   ├── routes/
-│   ├── models/
-│   ├── middleware/
-│   ├── config/
-│   └── server.js
-│
-└── Frontend/
-    ├── src/
-    ├── components/
-    ├── pages/
-    └── main.jsx
-
-🌍 Deployment Architecture
-┌──────────────┐     HTTPS     ┌─────────────┐
-│   Frontend   │ ─────────────▶│   Backend   │
-│   Vercel     │               │   Render    │
-└──────────────┘               └─────────────┘
-                               │
-                               ▼
-                        MongoDB Atlas
 
 🎯 Purpose of This Project
 
-Build confidence with the MERN stack
+ThinkBoard was built to:
 
-Understand environment variables management
+Strengthen MERN stack skills
 
-Learn cloud deployment (Render + Vercel)
+Practice full-stack CRUD applications
 
-Practice complete CRUD operations
+Learn deployment workflow for real-world apps
 
-📄 License
+Understand CORS, APIs, rate-limiting & environment variables
 
-This project is for educational purposes only.
-You may use or modify it freely.
+🔗 Live Demo
+
+Frontend (Vercel):
+https://thinkboard-nine.vercel.app/
+
+Backend API (Render):
+https://thinkboard-2r0o.onrender.com/api/notes
