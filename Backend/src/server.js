@@ -13,10 +13,15 @@ const PORT=process.env.PORT || 5001;
 
 //middleware
 app.use(
-    cors({
-    origin:"http://localhost:5173",
-})
+  cors({
+    origin: [
+      "http://localhost:5173",
+      "https://thinkboard-nine.vercel.app"   // <-- your Vercel frontend domain
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+  })
 );
+
 app.use(express.json());
 app.use(ratelimiter);
 
